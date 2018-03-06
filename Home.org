@@ -1,3 +1,4 @@
 * Table of Contents
 
 - [[file:Bit-Manipulation.org][Bit manipulation]]
+- [[file:Probability.org][Probability]]
